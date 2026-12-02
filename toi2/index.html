@@ -12,10 +12,15 @@ section{padding:92px 44px;position:relative}h2{font:400 34px/1.15 Cormorant;marg
 .pr{list-style:none}.pr li{padding:17px 0}.pr b{display:block;font:400 27px/1.2 Cormorant;font-variant-numeric:lining-nums}
 .bt{display:inline-block;margin-top:28px;border:1px solid currentColor;padding:13px 30px;font:400 11px Montserrat;letter-spacing:.18em;text-transform:uppercase;color:inherit;text-decoration:none;background:none;cursor:pointer}
 form{display:grid;gap:6px;text-align:left}input[type=text]{background:none;border:0;border-bottom:1px solid #f5f1ea66;color:inherit;font:400 15px Montserrat;padding:14px 2px;border-radius:0}input::placeholder{color:#f5f1eab0}label{display:flex;gap:14px;align-items:center;padding:12px 2px;cursor:pointer}label input{appearance:none;width:16px;height:16px;border:1px solid #f5f1ea;border-radius:50%;flex:none}label input:checked{background:#f5f1ea;box-shadow:inset 0 0 0 3px var(--w)}form .bt{margin-top:24px}.ok{display:none;font:italic 400 34px Cormorant}.done form{display:none}.done .ok{display:block}
+.tbl{padding:24px 0 36px;overflow-x:clip}.tw{position:relative;margin:0 6px}.tb{width:100%;height:auto;mix-blend-mode:multiply}
+.hb{position:absolute;left:0;top:0;width:15%;z-index:2;pointer-events:none;will-change:transform;transform:translate(130vw,-40px)}.hb>b{display:block;animation:bob 1.3s ease-in-out infinite alternate}.hb img{width:100%;height:auto}.hb img+img{position:absolute;left:0;top:0}
+.hb img:first-child{animation:fa .1s steps(1) infinite}.hb img+img{animation:fa .1s steps(1) infinite reverse}@keyframes fa{0%{opacity:1}50%{opacity:0}}@keyframes bob{from{translate:0 -3px}to{translate:0 3px}}
+.hb.st img{animation-play-state:paused}@media (prefers-reduced-motion:reduce){.hb img,.hb>b{animation:none!important}.hb img+img{display:none}}
 footer{padding:70px 40px 60px;font-size:11px;line-height:2}footer a{color:inherit}.rv{opacity:0;transform:translateY(22px);transition:1.3s cubic-bezier(.2,.7,.2,1)}.rv.in{opacity:1;transform:none}</style></head><body class="lock">
 <div class="cover"><video muted playsinline preload="auto" poster="../art/env/r-toi.webp" src="../art/env/r-toi.mp4"></video><button data-open aria-label="Ачуу"><span>БАСЫП АЧЫҢЫЗ</span></button></div>
 <main><div class="one"><div class="sm">Үйлөнүү тойго<br>чакырабыз</div><div class="nm">Нурислам</div><div class="amp">жана</div><div class="nm" style="margin-top:8px">Аяна</div><div class="dt">12 · 06 · 2027</div></div>
 <section class="rv"><div class="ln"></div><h2>Урматтуу коногубуз!</h2><p>Балдарыбыз Нурислам менен Аянанын үйлөнүү тоюна арналган ак дасторконубузга чакырабыз. Төрүбүздөн орун алып, ак батаңызды бериңиз.</p><p class="sm" style="margin-top:36px">Той ээлери</p><h3>Эрмек жана Гүлзат</h3></section>
+<section class="tbl" aria-hidden="true"><div class="tw"><img class="tb rv" src="../art/gen/table.webp" width="900" height="815" alt=""><i class="hb"><b><img src="../art/gen/hb-a.webp" width="320" height="431" alt=""><img src="../art/gen/hb-b.webp" width="320" height="431" alt=""></b></i><i class="hb"><b><img src="../art/gen/hb-a.webp" width="320" height="431" alt=""><img src="../art/gen/hb-b.webp" width="320" height="431" alt=""></b></i></div></section>
 <section class="wine"><div class="rv"><p class="sm" style="margin-bottom:24px">Ишемби, саат 17:00</p><div class="d"><span>12</span><i></i><span>06</span><i></i><span>27</span></div><div class="cd"><div><b data-k="d">0</b><small>күн</small></div><div><b data-k="h">0</b><small>саат</small></div><div><b data-k="m">0</b><small>мүнөт</small></div><div><b data-k="s">0</b><small>секунд</small></div></div></div></section>
 <section class="rv"><div class="ovw"><img class="ov" src="../art/photo/9.webp" alt=""></div></section>
 <section class="rv" style="padding-top:20px"><h2>Тойдун тартиби</h2><ul class="pr"><li><b>17:00</b>Конокторду тосуп алуу</li><li><b>18:00</b>Той ачылат</li><li><b>19:30</b>Жаштардын бийи</li><li><b>22:00</b>Торт</li></ul></section>
@@ -24,4 +29,21 @@ footer{padding:70px 40px 60px;font-size:11px;line-height:2}footer a{color:inheri
 <footer>Бул үлгү. Аты-жөндөр ойдон чыгарылган<br><a href="https://wa.me/996703170304">Ушундай чакыруу керекпи? WhatsApp 0703 170 304</a></footer></main>
 <script>const c=document.querySelector('.cover'),D=new Date('2027-06-12T17:00');c.querySelector('button').onclick=()=>{c.querySelector('video').play().catch(()=>{});c.classList.add('open');setTimeout(()=>{document.body.classList.remove('lock');c.remove()},4200)};if(location.hash=='#open'){c.remove();document.body.classList.remove('lock')}
 function t(){let x=Math.max(0,(D-Date.now())/1000|0);const v={d:x/86400|0,h:x%86400/3600|0,m:x%3600/60|0,s:x%60};document.querySelectorAll('[data-k]').forEach(e=>e.textContent=String(v[e.dataset.k]).padStart(2,'0'))}t();setInterval(t,1000);
-const io=new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting&&x.target.classList.add('in')),{threshold:.1});document.querySelectorAll('.rv').forEach(e=>location.hash=='#open'?e.classList.add('in'):io.observe(e));document.querySelector('form').onsubmit=e=>{e.preventDefault();document.querySelector('#r').classList.add('done')}</script></body></html>
+const io=new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting&&x.target.classList.add('in')),{threshold:.1});document.querySelectorAll('.rv').forEach(e=>location.hash=='#open'?e.classList.add('in'):io.observe(e));document.querySelector('form').onsubmit=e=>{e.preventDefault();document.querySelector('#r').classList.add('done')}
+/* колибри: машут крыльями (2 кадра), зависают у роз на столе и перелетают */
+(()=>{const tw=document.querySelector('.tw'),B=[...tw.querySelectorAll('.hb')],RM=matchMedia('(prefers-reduced-motion: reduce)').matches,
+FE=[[22.8,53.5,1],[84,12,1]],AIR=[[6,-26],[24,-30],[44,-28],[64,-30],[8,6],[26,0],[40,-12],[72,-22]],busy=new Set();let vis=false;
+const put=(el,x,y,f)=>el.style.transform=`translate(${x}px,${y}px) scaleX(${f})`,
+feed=(k,w)=>{const[px,py,f]=FE[k],W=tw.clientWidth,H=tw.clientHeight;return[f>0?px/100*W-.02*w-2:px/100*W-.98*w+2,py/100*H-.51*w,f]};
+if(RM){put(B[0],...feed(0,B[0].offsetWidth));const w=B[1].offsetWidth;put(B[1],.3*tw.clientWidth,-.28*tw.clientHeight,1);return}
+B.forEach((el,i)=>{let x=null,y,f=1,cur='',n=i;
+function go(){if(!vis||document.hidden)return setTimeout(go,700);const W=tw.clientWidth,H=tw.clientHeight,w=el.offsetWidth;let nx,ny,nf;busy.delete(cur);
+const fr=FE.map((p,k)=>k).filter(k=>!busy.has('f'+k)),fk=fr.length?fr[Math.random()*fr.length|0]:-1;
+if(n++%2==1&&fk>=0&&Math.random()<.85){cur='f'+fk;[nx,ny,nf]=feed(fk,w)}
+else{const c=AIR.map((p,k)=>k).filter(k=>!busy.has('a'+k)&&'a'+k!=cur),k=c[Math.random()*c.length|0];cur='a'+k;nx=(AIR[k][0]+Math.random()*6-3)/100*W;ny=(AIR[k][1]+Math.random()*4-2)/100*H;nf=0}
+busy.add(cur);
+if(x===null){x=W+w;y=ny-60;f=1;el.style.transition='none';put(el,x,y,f);el.offsetWidth}
+if(!nf)nf=nx>x+30?-1:nx<x-30?1:f;const t=Math.min(1.5,Math.max(.55,Math.hypot(nx-x,ny-y)/280));
+el.style.transition=`transform ${t}s cubic-bezier(.55,0,.25,1)`;put(el,nx,ny,nf);x=nx;y=ny;f=nf;setTimeout(go,(t+(cur[0]=='f'?2.6:1.2)+Math.random()*2)*1e3)}
+setTimeout(go,i*1600)});
+new IntersectionObserver(e=>{vis=e[0].isIntersecting;B.forEach(b=>b.classList.toggle('st',!vis))}).observe(tw)})()</script></body></html>
